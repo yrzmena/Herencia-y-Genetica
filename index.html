@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genética y Herencia: El Código de tu Vida</title>
+
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- NAVBAR                                       -->
+<!-- ============================================ -->
+<nav class="navbar">
+  <div class="brand">
+    <span>ORGANISMOS<span style="color:var(--accent)">
+  </div>
+  <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰ MENÚ</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#conceptos">Conceptos</a></li>
+    <li><a href="#adn-arn">ADN y ARN</a></li>
+    <li><a href="#genes">Genes</a></li>
+    <li><a href="#expresion">Expresión</a></li>
+    <li><a href="#herencia">Herencia</a></li>
+    <li><a href="#mitos">Mitos</a></li>
+  </ul>
+</nav>
+
+
+<!-- ============================================ -->
+<!-- 1. HERO / INICIO                             -->
+<!-- ============================================ -->
+<section id="inicio">
+  <div class="hero-grid">
+    <div>
+      <span class="section-tag">// Programacion · 6AMP</span>
+      <h1 class="hero-title">
+        GENÉTICA<br>
+        <span class="dark">y</span> <span class="accent">HERENCIA</span><br>
+      </h1>
+      <p class="hero-subtitle">
+        ¿Alguna vez te has preguntado por qué te pareces a tus padres o cómo sabe tu cuerpo cómo crecer? Todo está escrito en un lenguaje invisible llamado <strong>ADN</strong>.
+      </p>
+      <div class="hero-meta">
+        <span class="meta-chip">ADN</span>
+        <span class="meta-chip blue">Información biológica</span>
+        <span class="meta-chip dark">Transmisión de características</span>
+      </div>
+    </div>
+
+    <!-- IMAGEN: ADN doble hélice (puedes reemplazar por <img>) -->
+    <div class="img-dna-header">
+      <svg class="dna-svg dna-spin" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3a6076"/>
+            <stop offset="1" stop-color="#7096a8"/>
+          </linearGradient>
+        </defs>
+        <g stroke="#0a0a0a" stroke-width="3" fill="none">
+          <path d="M60,10 Q140,40 60,70 Q140,100 60,130 Q140,160 60,190 Q140,220 60,250" stroke="url(#g1)" stroke-width="6"/>
+          <path d="M140,10 Q60,40 140,70 Q60,100 140,130 Q60,160 140,190 Q60,220 140,250" stroke="url(#g1)" stroke-width="6"/>
+          <line x1="65" y1="25" x2="135" y2="25" stroke="#0a0a0a"/>
+          <line x1="80" y1="40" x2="120" y2="40" stroke="#0a0a0a"/>
+          <line x1="95" y1="55" x2="105" y2="55" stroke="#0a0a0a"/>
+          <line x1="80" y1="85" x2="120" y2="85" stroke="#0a0a0a"/>
+          <line x1="65" y1="100" x2="135" y2="100" stroke="#0a0a0a"/>
+          <line x1="80" y1="115" x2="120" y2="115" stroke="#0a0a0a"/>
+          <line x1="95" y1="145" x2="105" y2="145" stroke="#0a0a0a"/>
+          <line x1="80" y1="160" x2="120" y2="160" stroke="#0a0a0a"/>
+          <line x1="65" y1="175" x2="135" y2="175" stroke="#0a0a0a"/>
+          <circle cx="65" cy="25" r="6" fill="#ffd6c2"/>
+          <circle cx="135" cy="25" r="6" fill="#c2e2ff"/>
+          <circle cx="65" cy="100" r="6" fill="#d6f5d6"/>
+          <circle cx="135" cy="100" r="6" fill="#fff3a8"/>
+          <circle cx="65" cy="175" r="6" fill="#ffd6c2"/>
+          <circle cx="135" cy="175" r="6" fill="#c2e2ff"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 2. CONCEPTOS BASE                            -->
+<!-- ============================================ -->
+<section id="conceptos">
+  <span class="section-tag">// 01 Fundamentos</span>
+  <h2>Conceptos Base:<br>El "Cómo" y el "Qué"</h2>
+  <p style="max-width:700px;font-size:18px">Para entender la genética, primero hay que separar dos ideas fundamentales:</p>
+
+  <div class="concepts-grid">
+    <div class="concept-card blue reveal">
+      <span class="icon">🧬</span>
+      <h3>Genética</h3>
+      <p>Estudia el funcionamiento del material genético (ADN y ARN), es decir, cómo se guarda y usa la información biológica.</p>
+    </div>
+    <div class="concept-card dark reveal">
+      <span class="icon" style="background:var(--bg)">👨‍👩‍👧</span>
+      <h3>Herencia</h3>
+      <p>Es el proceso mediante el cual esa información se transmite de padres a hijos.</p>
+    </div>
+  </div>
+
+  <div class="idea-key reveal">
+    La genética explica el <span style="color:var(--accent)">sistema</span>,<br>
+    la herencia explica el <span style="color:var(--accent)">resultado</span>.
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 3. ADN Y ARN                                 -->
+<!-- ============================================ -->
+<section id="adn-arn" class="molecules-section">
+  <span class="section-tag">// 02 Las moléculas de la vida</span>
+  <h2>Ácidos Nucleicos</h2>
+  <p style="max-width:700px;font-size:18px">Los seres vivos funcionan gracias a dos moléculas principales que guardan y transportan toda la información biológica.</p>
+
+  <div class="molecules-grid">
+    <!-- Tarjeta ADN -->
+    <div class="molecule-card adn reveal">
+      <div class="molecule-header">
+        <span class="mol-tag">01</span>
+        <h3>ADN</h3>
+      </div>
+      <div class="molecule-body">
+        <p style="font-style:italic;color:#444">Ácido Desoxirribonucleico — la molécula que contiene toda la información genética de un organismo.</p>
+
+        <h4>Características</h4>
+        <ul>
+          <li>Tiene forma de doble hélice</li>
+          <li>Es extremadamente larga y compacta</li>
+          <li>Se encuentra en el núcleo celular</li>
+          <li>Es estable (no cambia fácilmente)</li>
+        </ul>
+
+        <h4>Función principal</h4>
+        <p>Guardar toda la información necesaria para construir y mantener un ser vivo.</p>
+
+        <!-- IMAGEN: estructura del ADN - reemplaza por <img src="..." alt="..."> -->
+        <div class="img-placeholder">
+<img src="doselise.png" alt="Estructura del ADN"  />        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta ARN -->
+    <div class="molecule-card arn reveal">
+      <div class="molecule-header"><br>
+        <span class="mol-tag">02</span>
+        <h3>ARN</h3>
+      </div>
+      <div class="molecule-body">
+        <p style="font-style:italic;color:#444">Ácido Ribonucleico — el encargado de trabajar con la información del ADN.</p>
+
+        <h4>Características</h4>
+        <ul>
+          <li>Es más corto que el ADN</li>
+          <li>Tiene una sola cadena</li>
+          <li>Es más dinámico y temporal</li>
+        </ul>
+
+        <h4>Función principal</h4>
+        <p>Convertir la información del ADN en acciones dentro de la célula.</p>
+
+        <!-- IMAGEN: ARN esquema simple - reemplaza por <img src="..." alt="..."> -->
+        <div class="img-placeholder">
+          <img src="arn.jpg" alt="Estructura del ADN"  />        </div>:<br>"ARN — esquema simple de cadena simple"
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 4. ALFABETO DEL ADN                          -->
+<!-- ============================================ -->
+<section id="alfabeto" class="alphabet-section">
+  <span class="section-tag">// 03 El lenguaje del ADN</span>
+  <h2>Un alfabeto<br>de 4 letras</h2>
+  <p style="max-width:700px;font-size:18px">El ADN está escrito con un "alfabeto" de 4 bases nitrogenadas. Toda la información de la vida cabe en estas cuatro letras.</p>
+
+  <div class="bases-display">
+    <div class="base-box reveal">
+      <div class="base-letter">A</div>
+      <div class="base-name">Adenina</div>
+    </div>
+    <div class="base-box reveal">
+      <div class="base-letter">T</div>
+      <div class="base-name">Timina</div>
+    </div>
+    <div class="base-box reveal">
+      <div class="base-letter">C</div>
+      <div class="base-name">Citosina</div>
+    </div>
+    <div class="base-box reveal">
+      <div class="base-letter">G</div>
+      <div class="base-name">Guanina</div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:40px">🔗 Regla fundamental de pareo</h3>
+  <div class="pairing">
+    <div class="pair"><span>A</span><span>↔</span><span>T</span></div>
+    <div class="pair"><span>C</span><span>↔</span><span>G</span></div>
+  </div>
+  <p style="margin-top:20px;font-size:15px;color:#555">Esto asegura que la información genética se copie de forma <strong>correcta</strong>.</p>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 5. ESTRUCTURA DEL ADN                        -->
+<!-- ============================================ -->
+<section id="estructura" class="structure-section">
+  <span class="section-tag">// 04 Estructura</span>
+  <h2>Cómo se construye<br>la información</h2>
+  <p style="max-width:700px;font-size:18px">El ADN está formado por unidades llamadas <strong>nucleótidos</strong>. Cada nucleótido tiene tres partes:</p>
+
+  <div class="nucleotide-display">
+    <div class="nucleo-part reveal">
+      <span class="num">1</span>
+      <h4>Azúcar</h4>
+      <p style="font-size:14px;color:#444">Desoxirribosa, la base estructural</p>
+    </div>
+    <div class="nucleo-part reveal">
+      <span class="num">2</span>
+      <h4>Grupo Fosfato</h4>
+      <p style="font-size:14px;color:#444">Conecta los nucleótidos entre sí</p>
+    </div>
+    <div class="nucleo-part reveal">
+      <span class="num">3</span>
+      <h4>Base Nitrogenada</h4>
+      <p style="font-size:14px;color:#444">A, T, C o G — la información en sí</p>
+    </div>
+  </div>
+
+  <div class="proteins-info" style="background:var(--bg)">
+    <h3>¿Por qué es importante esta estructura?</h3>
+    <div class="func-grid">
+      <div class="func-item">📦 Almacenar muchísima información en poco espacio</div>
+      <div class="func-item">🔁 Copiar el ADN durante la división celular</div>
+      <div class="func-item">🛡️ Mantener la estabilidad genética de la especie</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 6. GENES Y CROMOSOMAS                        -->
+<!-- ============================================ -->
+<section id="genes">
+  <span class="section-tag">// 05 Organización del ADN</span>
+  <h2>Genes y Cromosomas</h2>
+  <p style="max-width:700px;font-size:18px">El ADN no está desordenado dentro de la célula, está altamente organizado en distintos niveles.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Concepto</th>
+          <th>Descripción</th>
+          <th>Función</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>🧬 Gen</td>
+          <td>Pequeño fragmento de ADN que contiene una instrucción específica.</td>
+          <td>Determina características como color de ojos, estatura o tipo de cabello.</td>
+        </tr>
+        <tr>
+          <td>🧷 Cromosoma</td>
+          <td>Estructura formada por ADN compactado y proteínas llamadas histonas.</td>
+          <td>Protege el ADN, lo organiza y permite la división celular correcta.</td>
+        </tr>
+        <tr>
+          <td>📦 Genoma</td>
+          <td>Conjunto completo de ADN de un organismo.</td>
+          <td>Contiene todas las instrucciones biológicas de un ser vivo.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- IMAGEN: cromosomas humanos - reemplaza por <img src="..." alt="..."> -->
+  <div class="img-placeholder" style="margin-top:30px;height:380px">
+<img src="doscromo.jpg" alt="Estructura del ADN"  /> 
+  </div>
+
+  <div class="chromosome-fact">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent-light)">// los humanos tenemos</p>
+    <span class="big-num">46</span>
+    <p style="font-size:22px;font-weight:600">cromosomas (23 pares)</p>
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 7. EXPRESIÓN GENÉTICA                        -->
+<!-- ============================================ -->
+<section id="expresion" class="expression-section">
+  <span class="section-tag">// 06 Expresión genética</span>
+  <h2>Cómo se crean<br>las proteínas</h2>
+  <p style="max-width:700px;font-size:18px">La información del ADN no se usa directamente. Primero debe convertirse en proteínas a través de un proceso de varios pasos.</p>
+
+  <div class="steps-flow">
+    <div class="step-card reveal">
+      <div class="step-num">1</div>
+      <h4>Transcripción</h4>
+      <p>El ADN se copia en ARN mensajero (ARNm) dentro del núcleo.</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-num">2</div>
+      <h4>Transporte</h4>
+      <p>El ARNm sale del núcleo hacia el ribosoma.</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-num">3</div>
+      <h4>Traducción</h4>
+      <p>El ribosoma lee el mensaje genético del ARNm.</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-num">4</div>
+      <h4>Ensamblaje</h4>
+      <p>El ARN de transferencia (ARNt) trae aminoácidos.</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-num">5</div>
+      <h4>Resultado</h4>
+      <p>Se forma una <strong>proteína funcional</strong>.</p>
+    </div>
+  </div>
+
+  <div class="proteins-info">
+    <h3>🧪 ¿Por qué son importantes las proteínas?</h3>
+    <p>Las proteínas son las "herramientas" del cuerpo. Sin ellas, nada funcionaría.</p>
+    <div class="func-grid">
+      <div class="func-item">💪 Forman músculos y tejidos</div>
+      <div class="func-item">⚗️ Regulan reacciones químicas</div>
+      <div class="func-item">🛡️ Defienden el organismo (sistema inmune)</div>
+      <div class="func-item">🚛 Transportan sustancias</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 8. HERENCIA GENÉTICA                         -->
+<!-- ============================================ -->
+<section id="herencia">
+  <span class="section-tag">// 07 Herencia</span>
+  <h2>Herencia Genética:<br>el puente entre generaciones</h2>
+  <p style="max-width:700px;font-size:18px">Cada persona recibe una combinación única de información de ambos padres. No es una copia exacta — es algo nuevo.</p>
+
+  <div class="inheritance-diagram">
+    <div class="parent-box mama">
+      <span class="emoji">👩</span>
+      <div class="pct">50%</div>
+      <p style="font-weight:700;margin-top:6px">Madre</p>
+    </div>
+    <div class="parent-box papa">
+      <span class="emoji">👨</span>
+      <div class="pct">50%</div>
+      <p style="font-weight:700;margin-top:6px">Padre</p>
+    </div>
+    <div class="child-box">
+      <span class="emoji">👶</span>
+      <h4>= 100% TÚ</h4>
+      <p style="font-size:14px;color:#ccc">Una combinación genética única e irrepetible</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:50px">🧬 Alelos: variaciones de los genes</h3>
+  <p>Los genes pueden tener diferentes versiones llamadas <strong>alelos</strong>. Por ejemplo, un gen puede tener alelos para <em>ojos cafés</em> u <em>ojos azules</em>. La combinación de alelos determina el resultado final.</p>
+
+  <h3 style="margin-top:40px">👁️ Genotipo vs Fenotipo</h3>
+  <div class="gp-grid">
+    <div class="gp-card geno">
+      <span class="label">// Genotipo</span>
+      <h4>Lo que hay <em>dentro</em></h4>
+      <p>Es la información genética interna — lo que tienes escrito en tu ADN, aunque no se vea.</p>
+      <p style="margin-top:14px;font-size:14px;background:var(--gray-soft);padding:12px;border-left:4px solid var(--accent)">
+        <strong>Ejemplo:</strong> genes de ojos claros heredados de los padres.
+      </p>
+    </div>
+    <div class="gp-card feno">
+      <span class="label" style="color:var(--dark)">// Fenotipo</span>
+      <h4>Lo que se <em>observa</em></h4>
+      <p>Es lo que se ve físicamente — el resultado visible de tus genes.</p>
+      <p style="margin-top:14px;font-size:14px;background:var(--gray-soft);padding:12px;border-left:4px solid var(--dark)">
+        <strong>Ejemplo:</strong> ojos claros visibles. El ambiente también influye.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 9. IMPORTANCIA + CONEXIÓN FINAL              -->
+<!-- ============================================ -->
+<section id="importancia" class="importance-section">
+  <span class="section-tag">// 08 Importancia</span>
+  <h2>¿Por qué importa<br>la genética?</h2>
+  <p style="max-width:700px;font-size:18px">Comprender estos procesos transforma nuestra capacidad de cuidar la salud, entender la vida y conocernos a nosotros mismos.</p>
+
+  <div class="imp-grid">
+    <div class="imp-item"><span class="check">✓</span> Comprender enfermedades hereditarias</div>
+    <div class="imp-item"><span class="check">✓</span> Estudiar la evolución de los seres vivos</div>
+    <div class="imp-item"><span class="check">✓</span> Mejorar tratamientos médicos</div>
+    <div class="imp-item"><span class="check">✓</span> Entender la diversidad humana</div>
+    <div class="imp-item"><span class="check">✓</span> Identificar parentescos biológicos</div>
+    <div class="imp-item"><span class="check">✓</span> Desarrollar nuevas terapias génicas</div>
+  </div>
+
+  <h2 style="margin-top:80px">🌟 Conexión Final</h2>
+  <p style="max-width:700px;font-size:18px">Todo en el cuerpo funciona como una cadena perfectamente organizada:</p>
+
+  <div class="connection-flow">
+    <div class="flow-step"><span class="emoji">🧬</span><div class="name">ADN</div><div class="desc">Almacena la información</div></div>
+    <div class="flow-step"><span class="emoji">🧷</span><div class="name">Genes</div><div class="desc">Contienen instrucciones</div></div>
+    <div class="flow-step"><span class="emoji">📦</span><div class="name">Cromosomas</div><div class="desc">Organizan el ADN</div></div>
+    <div class="flow-step"><span class="emoji">🧫</span><div class="name">ARN</div><div class="desc">Interpreta la información</div></div>
+    <div class="flow-step"><span class="emoji">🧪</span><div class="name">Proteínas</div><div class="desc">Ejecutan funciones</div></div>
+    <div class="flow-step"><span class="emoji">👨‍👩‍👧</span><div class="name">Herencia</div><div class="desc">Transmite a la siguiente generación</div></div>
+  </div>
+
+  <div class="idea-key" style="margin-top:60px">
+    La genética no solo explica <span style="color:var(--accent)">cómo somos</span>,<br>
+    sino también <span style="color:var(--accent)">por qué somos únicos</span>.
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- 10. ZONA INTERACTIVA: MITOS                  -->
+<!-- ============================================ -->
+<section id="mitos" class="myths-section">
+  <span class="section-tag">// 09 Zona interactiva</span>
+  <h2>🧩 Mitos de<br>la Genética</h2>
+  <p class="myths-intro">Pon a prueba lo que aprendiste. ¿Verdadero o Falso? Cada respuesta correcta te da <strong style="color:var(--accent)">+10 puntos</strong>.</p>
+
+  <!-- Estadísticas -->
+  <div class="game-stats">
+    <div class="stat-box">
+      <div class="stat-label">Puntos</div>
+      <div class="stat-value" id="score">0</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Mito</div>
+      <div class="stat-value"><span id="currentMyth">1</span><span style="color:var(--gray);font-size:30px">/10</span></div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Aciertos</div>
+      <div class="stat-value" id="correctCount">0</div>
+    </div>
+  </div>
+
+  <!-- Barra de progreso -->
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Tarjeta del mito actual -->
+  <div class="myth-card" id="mythCard">
+    <div class="myth-number" id="mythNumber">1</div>
+    <span class="myth-emoji" id="mythEmoji">🧬</span>
+    <p class="myth-statement" id="mythStatement">Cargando mito...</p>
+    <div class="myth-buttons">
+      <button class="btn-answer true" onclick="answerMyth(true)">✔ VERDADERO</button>
+      <button class="btn-answer false" onclick="answerMyth(false)">❌ FALSO</button>
+    </div>
+    <div class="feedback" id="feedback">
+      <div class="verdict" id="verdict"></div>
+      <div class="explanation" id="explanation"></div>
+    </div>
+  </div>
+
+  <!-- Controles -->
+  <div class="myth-controls">
+    <button class="btn-control reset" onclick="resetGame()">↺ Reiniciar</button>
+    <button class="btn-control" id="nextBtn" onclick="nextMyth()" disabled>Siguiente mito →</button>
+  </div>
+
+  <!-- Resultados finales -->
+  <div class="final-result" id="finalResult">
+    <span class="section-tag" style="background:var(--accent);color:var(--ink)">// Resultados finales</span>
+    <h3 style="font-size:36px;margin-top:14px">¡Has terminado!</h3>
+    <div class="final-score" id="finalScore">0</div>
+    <p class="final-msg" id="finalMsg">Mensaje</p>
+
+    <div class="table-wrap">
+      <table class="results-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Mito</th>
+            <th>Tu resp.</th>
+            <th>Correcta</th>
+            <th>Resultado</th>
+          </tr>
+        </thead>
+        <tbody id="resultsTableBody"></tbody>
+      </table>
+    </div>
+
+    <button class="btn-control" onclick="resetGame()" style="background:var(--dark);color:var(--bg)">🔄 JUGAR DE NUEVO</button>
+  </div>
+</section>
+
+
+<!-- ============================================ -->
+<!-- FOOTER                                       -->
+<!-- ============================================ -->
+<footer>
+  <div class="brand">
+    <span class="brand-logo">🧬</span>
+    <span>GENÉTICA<span style="color:var(--accent)">.</span>EDU</span>
+  </div>
+  <p>Página educativa interactiva sobre Genética y Herencia.</p>
+  <p style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;margin-top:14px;color:#777">// Hecho para aprender · Biología · 2026</p>
+</footer>
+
+
+<!-- Script de la zona interactiva -->
+<script src="script.js"></script>
+
+</body>
+</html>
